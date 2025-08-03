@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "231458664914",
+    "project_id": "olx-clone-9fb9e",
+    "storage_bucket": "olx-clone-9fb9e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231458664914:android:5dc6753a19c8496d2ad80b",
+        "android_client_info": {
+          "package_name": "com.muhammadali.olxapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "231458664914-056p7rto6evr3gr8jsm04vbj5nnaanvm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlZs_lYyoPM5U08_9c8HImSTofknBhk60"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "231458664914-056p7rto6evr3gr8jsm04vbj5nnaanvm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
